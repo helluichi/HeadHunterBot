@@ -1,0 +1,8 @@
+# Зависимости для разработки и тестирования (не нужны для работы бота).
+# Установка: pip install -r requirements-dev.txt
+
+-r requirements.txt
+
+pytest>=8.0,<9.0
+pytest-asyncio>=0.24,<1.0
+ruff>=0.7,<1.0

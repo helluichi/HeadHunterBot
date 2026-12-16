@@ -1,0 +1,25 @@
+# =============================================================================
+#  Проект: чат-бот MAX на базе Yandex Assistant для документации API HH.ru
+#  Файл: requirements.txt — все библиотеки, необходимые для работы приложения
+#  Установка:  python -m venv .venv && .venv\Scripts\activate
+#              pip install -r requirements.txt
+# =============================================================================
+
+# --- Веб-слой (webhook-режим MAX) -------------------------------------------
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+
+# --- HTTP-клиент (MAX Bot API, Yandex Cloud AI Studio, GitHub API) ----------
+httpx>=0.27,<1.0
+
+# --- Валидация и сериализация событий MAX -----------------------------------
+pydantic>=2.8,<3.0
+
+# --- Загрузка «секретов» из .env-файла (функция load_env) -------------------
+python-dotenv>=1.0,<2.0
+
+# --- Работа с базой данных PostgreSQL ---------------------------------------
+# SQLAlchemy 2.x — выбранный по требованиям ORM/фреймворк
+SQLAlchemy>=2.0,<2.2
+# Драйвер PostgreSQL (psycopg 3). URL: postgresql+psycopg://user:pass@host/db
+psycopg[binary]>=3.2,<3.4

@@ -1,0 +1,15 @@
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = [".venv", "data", ".tmp", "__pycache__"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM"]
+ignore = [
+    "E501",  # длина строк проверяется редактором, а не линтером
+    "B008",  # вызовы в значениях по умолчанию нужны для FastAPI/argparse
+    "UP042",  # str+Enum оставлен для совместимости со старыми версиями Python
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["SIM117"]  # вложенные with в тестах читаются лучше
