@@ -551,4 +551,5 @@ git push -u origin main
 * Документация API HH.ru: [github.com/hhru/api](https://github.com/hhru/api)
 * Документация MAX Bot API: [dev.max.ru/docs-api](https://dev.max.ru/docs-api)
 * Документация Yandex AI Studio: [yandex.cloud/ru/docs/ai-studio](https://yandex.cloud/ru/docs/ai-studio/)#   H e a d H u n t e r B o t  
+ #   H e a d H u n t e r B o t  
  
